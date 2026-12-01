@@ -1,0 +1,25 @@
+# Kingdom Plaza
+
+> Kingdom Plaza (Kingdom Plaza Mall), formerly Normandy Mall, is a community mall at 5310 Lenox Avenue, Jacksonville, FL 32205, in the Normandy Village area of Jacksonville's Westside. It is a coming together of retail merchants and community-centered businesses offering family entertainment, Southern cuisine and personal growth resources, supported by the nonprofit The Potter's House Community Development Empowering Center (TPHCDEC).
+
+- Address: 5310 Lenox Avenue, Jacksonville, FL 32205
+- Main phone: (904) 394-0875
+- Event booking: (904) 929-7063, events@tphcdec.org
+- Email: contact@tphcdec.org
+- Mall hours: 10 AM – 8 PM (individual businesses may vary)
+- Google rating: 4.6 from 37 reviews
+- Accessibility: wheelchair accessible entrance
+- Facebook: https://www.facebook.com/kingdomplazajax/
+
+## Inside the Plaza
+- King Pins Bowling Center (opened 2007): 20 professional regulation lanes, large-screen TVs, arcade games, pro shop, leagues, birthday parties, youth lock-ins, school and non-profit events. https://rgwebd.github.io/kingdomplaza/king-pins-bowling.html
+- The Potter's House Soul Food Bistro: Southern-style home cooking, senior meal discounts, non-profit catering discounts, event catering, culinary internships. https://rgwebd.github.io/kingdomplaza/soul-food-bistro.html
+- Temple Builders: fitness center in Suite 27. https://rgwebd.github.io/kingdomplaza/fitness.html
+- The Venue and Regency Room: 2,600 sq ft banquet hall with stage and A/V, up to 180 banquet or 200 theater seating; tables, chairs, setup time and staff included; Soul Food Bistro catering. Rates and dates from the booking line. https://rgwebd.github.io/kingdomplaza/event-venues.html
+- Business Center: jobs and career information, job fairs, resume workshops, free tax preparation in season. https://rgwebd.github.io/kingdomplaza/business-center.html
+- Leasing and tenants: retail and office space available; tenant directory. https://rgwebd.github.io/kingdomplaza/leasing.html
+
+## More
+- Community programs: https://rgwebd.github.io/kingdomplaza/community.html
+- About and history (Normandy Mall opened 1963; purchased by The Potter's House International Ministries in 2002; renovated 2003-2006): https://rgwebd.github.io/kingdomplaza/about.html
+- Visit, hours and contact: https://rgwebd.github.io/kingdomplaza/visit.html
