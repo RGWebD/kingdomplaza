@@ -30,8 +30,7 @@ def leasing():
     p=P('leasing')
     tc=[]
     for i,(lg,n,d) in enumerate(TENANTS):
-        dk=' dk' if lg in ('kingpins','templebuilders','thevenue','slickexperience','tellison') else ''
-        if lg in ('kingpins','bistro'): dk=''
+        dk=''
         tc.append(f'<div class="tcard" data-r style="--d:{i%5}"><span class="n">{i+1:02d}</span><div class="lg{dk}"><img src="logos/{lg}.webp" alt="{E(n)} logo" loading="lazy"></div><b>{E(n)}</b><small>{E(d)}</small></div>')
     body=storefront(p,'Leasing &amp; Tenants','Looking for a place to launch or relocate your business? We have spaces available in Kingdom Plaza, right in the heart of Jacksonville’s Westside.',
         facts=[('Westside','Heart of the community'),('177,000','Sq ft mall')],ctas=callbtn()+f'<a class="btn ghost" href="#wish">{I["store"]}Start an inquiry</a>',win_label='Now leasing')
@@ -53,7 +52,7 @@ def leasing():
     return ('Leasing & Tenants | Retail Space at Kingdom Plaza, Jacksonville','Lease retail or office space at Kingdom Plaza on Jacksonville’s Westside, the former Normandy Mall. See the tenant directory and start a leasing inquiry. Call (904) 394-0875.',ld,body)
 
 def community():
-    zz=('Community',ZC['gather'],'07','Gather','center-court',None,None,'Center court at Kingdom Plaza during a community day, with balloons and families walking the mall')
+    zz=('Community',ZC['gather'],'07','Gather',None,None,'people','Center court at Kingdom Plaza during a community day, with balloons and families walking the mall')
     progs=[('First Fridays','Family night','Food trucks, games, face painting and balloon creations, line dancing and Zumba, karaoke, bowling and business networking. Something for everyone.','var(--mag)'),
            ('Job fairs','Hiring','Employers come to Kingdom Plaza to meet job seekers, from community job fairs to veterans job and resource fairs.','var(--sky)'),
            ('Free tax preparation','Tax season','Free income tax preparation at the Business Office on Saturday mornings during tax season, first come, first served.','var(--grow)'),

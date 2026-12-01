@@ -106,12 +106,12 @@ def footer(absb=''):
 <nav class="mbar" aria-label="Quick actions"><a class="c" href="tel:{TEL}">{I['phone']}Call</a><a href="{MAPS_DIR}" target="_blank" rel="noopener">{I['pin']}Directions</a><a href="{absb}event-venues.html#plan">{I['cal']}Book a room</a></nav>
 <script src="{absb}script.js" defer></script></body></html>'''
 
-def open_band(title,sub,ghost='COME ON IN',btn2=None):
+def open_band(title,sub,ghost='COME ON IN',btn2=None,tel=None):
     b2=btn2 or (MAPS_DIR,'Get directions',True)
     tgt=' target="_blank" rel="noopener"' if b2[2] else ''
-    return f'''<section class="open ceiling on-dark" aria-labelledby="ob-h"><span class="ghostw" aria-hidden="true">{ghost}</span><div class="wrap">
+    return f'''<section class="openband ceiling on-dark" aria-labelledby="ob-h"><span class="ghostw" aria-hidden="true">{ghost}</span><div class="wrap">
 <div class="neon" aria-hidden="true">OPEN</div><h2 id="ob-h">{title}</h2><p class="lead">{sub}</p>
-<div class="ctas"><a class="btn call" href="tel:{TEL}">{I['phone']}Call {PHONE}</a><a class="btn ghost lt" href="{b2[0]}"{tgt}>{b2[1]}</a></div>
+<div class="ctas"><a class="btn call" href="tel:{(tel or (TEL,PHONE))[0]}">{I['phone']}Call {(tel or (TEL,PHONE))[1]}</a><a class="btn ghost lt" href="{b2[0]}"{tgt}>{b2[1]}</a></div>
 <p class="addr">{STREET} · {CITY}, {REGION} {ZIP} · Mall hours {HOURS}</p></div></section>'''
 
 def storefront(p,h1,lead,facts=(),ctas=None,crumb=None,win_label=None):

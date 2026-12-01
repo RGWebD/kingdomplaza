@@ -5,7 +5,7 @@ def about():
     st=''.join(f'<div class="step"><div class="yr"><span></span></div><div class="bd"><span class="y">{y}</span><h3>{t}</h3><p>{d}</p></div></div>' for y,t,d in HISTORY)
     gl=''.join(f'<li>{E(g)}</li>' for g in GOALS)
     body=storefront(zz,'A Westside landmark, reborn','Formerly Normandy Mall, Kingdom Plaza is a coming together of retail merchants and community-centered businesses, and the premier retail center and family empowerment facility on the Westside of Jacksonville.',
-        facts=[('1963','Normandy Mall opens'),('2007','Kingdom Plaza era'),('2004','TPHCDEC founded')],crumb='About',win_label='5310 Lenox Ave')
+        facts=[('1963','Normandy Mall opens'),('177,000','Sq ft renewed'),('2004','TPHCDEC founded')],crumb='About',win_label='5310 Lenox Ave')
     body=body.replace('<li><a href="index.html#directory">Directory</a></li>','')
     body+=f'''<section class="sec"><div class="wrap two"><div class="prose"><p class="kick"><span class="kd">⌂</span>Who we are</p><h2>Family entertainment, fine Southern cuisine, personal growth</h2>
 <p class="big">Supported by The Potter’s House Community Development Empowering Center (TPHCDEC), our purpose is to aid, educate and mentor disadvantaged individuals and families and point them towards a life of self-sufficiency.</p>

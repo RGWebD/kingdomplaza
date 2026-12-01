@@ -37,7 +37,7 @@ def kiosk():
     return f'''<section class="sec dir-sec" id="directory" aria-labelledby="dir-h"><div class="wrap">
 <div class="sh c"><p class="kick"><span class="kd">★</span>Mall directory</p><h2 id="dir-h">Find your stop</h2><p class="lead">Bowling, soul food, a workout, a banquet hall and career help, all under one roof. Pick a stop or search the directory.</p></div>
 <div class="kiosk" data-kiosk><div class="k-head"><span class="t"><img src="brand/emblem-light.svg" alt="" width="34" height="34">Kingdom Plaza directory</span><span class="s"><i></i>Mall hours {HOURS}</span></div>
-<div class="k-body"><div class="k-screen">{svg}</div>
+<div class="k-body"><div class="k-screen">{svg}<div class="k-legend" aria-hidden="true">{"".join(f'<span style="--z:{c}"><i></i>{n}</span>' for n,c in ZONES.values())}</div></div>
 <div class="k-side"><label class="k-search"><span class="sr">Search the directory</span>{I["search"]}<input type="search" placeholder="Try bowling, food, jobs, lease…" autocomplete="off" data-ksearch></label>
 <div class="k-list" role="tablist" aria-label="Directory stops">{''.join(tabs)}</div>
 <div class="k-disp" aria-live="polite">{''.join(pans)}</div></div></div>
@@ -83,7 +83,7 @@ def home():
 <div class="trust"><div class="plate"><span class="pi">{I['clock']}</span><span><b>Mall hours {HOURS}</b><small>Individual businesses may vary</small></span></div>
 <div class="plate"><span class="pi">{I['star']}</span><span><b>{RATING} {stars(RATING)}</b><small>{REVIEWS} Google reviews</small></span></div></div></div>
 <div class="hshot"><div class="hdia harl" aria-hidden="true"></div><div class="hdia b harl" aria-hidden="true"></div><div class="hframe"><img src="img/facade-1200.webp" srcset="img/facade-1200.webp 1200w, img/facade-2400.webp 2400w, img/facade-700.webp 700w" sizes="(max-width:900px) 92vw, 560px" alt="The Kingdom Plaza entrance on Lenox Avenue, with its blue sign and gold crown" width="1200" height="800" fetchpriority="high">
-<span class="yah-pin" style="--x:47%;--y:74%"><span class="lbl">You are here</span><span class="st"></span><span class="ping"></span></span><span class="hcap">5310 Lenox Ave · Main entrance</span></div></div>
+<span class="yah-pin" style="--x:50%;--y:93%"><span class="lbl">You are here</span><span class="st"></span><span class="ping"></span></span><span class="hcap">5310 Lenox Ave · Main entrance</span></div></div>
 </div></section>'''
     words=['Bowling','Soul food','Fitness','Banquet hall','Job fairs','Leasing','First Fridays','Pro shop','Catering','Arcade','Workshops','Community']
     tick=f'<div class="tick" aria-hidden="true"><div class="tt">{"".join(f"<span>{w} ✦</span>" for w in words*2)}</div></div>'
