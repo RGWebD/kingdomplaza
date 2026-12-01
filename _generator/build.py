@@ -4,7 +4,7 @@ import pages_home, pages_inner, pages_inner2, pages_inner3
 ROOT=os.path.dirname(os.path.abspath(__file__)); SRC=ROOT+'/src'; OUT=ROOT+'/site'
 if os.path.exists(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT)
-for d in ('img','logos','brand'): shutil.copytree(f'{SRC}/{d}',f'{OUT}/{d}')
+for d in ('img','logos','brand','docs'): shutil.copytree(f'{SRC}/{d}',f'{OUT}/{d}')
 shutil.copy(f'{SRC}/styles.css',OUT);shutil.copy(f'{SRC}/script.js',OUT)
 pages=[]
 def write(fn,title,desc,ld,body,cur='',home=False):
@@ -40,9 +40,14 @@ ll=f"""# Kingdom Plaza
 - King Pins Bowling Center (opened 2007): 20 professional regulation lanes, large-screen TVs, arcade games, pro shop, leagues, birthday parties, youth lock-ins, school and non-profit events. {BASE}king-pins-bowling.html
 - The Potter's House Soul Food Bistro: Southern-style home cooking, senior meal discounts, non-profit catering discounts, event catering, culinary internships. {BASE}soul-food-bistro.html
 - Temple Builders: fitness center in Suite 27. {BASE}fitness.html
-- The Venue and Regency Room: 2,600 sq ft banquet hall with stage and A/V, up to 180 banquet or 200 theater seating; tables, chairs, setup time and staff included; Soul Food Bistro catering. Rates and dates from the booking line. {BASE}event-venues.html
-- Business Center: jobs and career information, job fairs, resume workshops, free tax preparation in season. {BASE}business-center.html
-- Leasing and tenants: retail and office space available; tenant directory. {BASE}leasing.html
+- The Venue and Regency Room: 2,600 sq ft banquet hall with stage and A/V, up to 180 banquet or 200 theater seating; tables, chairs, setup time and staff included; Soul Food Bistro catering (custom catering menu; outside catering with prior approval). Rates: The Venue $1,465 for 4 hours, additional hours $250/hr plus a $215 admin fee; Regency Room $1,265 for 4 hours, additional hours $200/hr plus a $215 admin fee. 4-hour rates include a refundable $250 damage deposit. 50% of the base rental rate is required and non-refundable to book; balance due no later than 30 days before the event. Request a date: {VENUE_REQ}. {BASE}event-venues.html
+- Business Center (Business Office, Suite 28; manager Mrs. Pennie Williams): jobs and career information, job fairs, resume workshops, free tax preparation on Saturdays 9 AM-1 PM, February to April. {BASE}business-center.html
+- Leasing and tenants: retail and office space available; online lease application {DOORLOOP}; front window display program for tenants ({BASE}{FRONT_PDF}). Tenants: {'; '.join(t[1] for t in TENANTS)}. {BASE}leasing.html
+
+## Management
+{chr(10).join(f'- {t}: {n}, {ph}' for m,n,t,ph,tl,em in STAFF)}
+- TPHCDEC: Bishop Vaughn McLaughlin (CEO), Lady Narlene McLaughlin (COO)
+- Fax: {FAX}
 
 ## More
 - Community programs: {BASE}community.html

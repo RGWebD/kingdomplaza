@@ -41,17 +41,34 @@ PAGES=[
 OTHER=[('community','Community'),('about','About'),('visit','Visit')]
 
 TENANTS=[
- ('kingpins','King Pins Bowling Center','Bowling, arcade & pro shop'),
- ('bistro',"The Potter's House Soul Food Bistro",'Southern home cooking & catering'),
- ('templebuilders','Temple Builders','Fitness center'),
- ('thevenue','The Venue at Kingdom Plaza Mall','Banquet & event hall'),
- ('langslittlelambs',"Lang's Little Lambs Preschool",'Preschool'),
- ('slickexperience','The Slick Experience','Barbershop · clean, cut, sharp'),
- ('rounddawaygirlz',"Round Da Way Girlz",'Lashes & beauty'),
- ('lechezluxe',"Le'Chez Luxe Beauty Salon",'Beauty salon'),
- ('tellison','T Ellison Fashion House','Fashion'),
- ('highmark','The Highmark Group, LLC','Management consulting & coworking'),
+ ('kingpins','King Pins Bowling Center','Bowling, arcade & pro shop',[('See King Pins','king-pins-bowling.html')]),
+ ('bistro',"The Potter's House Soul Food Bistro",'Southern home cooking & catering',[('Website','https://www.thesoulfoodbistro.com/'),('Details','soul-food-bistro.html')]),
+ ('templebuilders','Temple Builders','Fitness center · Suite 27',[('Website','http://gettemplefit.com'),('Details','fitness.html')]),
+ ('thevenue','The Venue at Kingdom Plaza Mall','Banquet & event hall',[('Request a date','https://bit.ly/kpvenue'),('Rates','event-venues.html#rates')]),
+ ('langslittlelambs',"Lang's Little Lambs Preschool",'Preschool',[('Email','mailto:kid003natasha@yahoo.com?subject=Lang%27s%20Little%20Lambs')]),
+ ('slickexperience','The Slick Experience','Barbershop · clean, cut, sharp',[]),
+ ('rounddawaygirlz',"Round Da Way Girlz",'Lashes & beauty',[('Facebook','https://www.facebook.com/rounddawaygirlz/')]),
+ ('lechezluxe',"Le'Chez Luxe Beauty Salon",'Beauty salon',[('Book online','https://squareup.com/appointments/book/7r39c2uvuq6lz2/L5NAHWKN4CRNQ/services')]),
+ ('tellison','T Ellison Fashion House','Fashion',[('Shop online','https://tellisonfashionhouse.com/')]),
+ ('highmark','The Highmark Group, LLC','Management consulting & coworking',[('Coworking space','https://teamhighmark.com/coworking-space')]),
+ ('vetsuccess','VetSuccess101','Medical consulting',[('Website','https://vetsuccess101.com')]),
+ ('wealthwatchers','Wealth Watchers','Building wealth for future generations',[('Website','https://wealthwatchersfl.com')]),
+ ('careplus','CarePlus Health Plans','Health plans',[('Website','https://www.careplushealthplans.com/')]),
+ ('cureviolence','Cure Violence Jacksonville','Westside MVP Team',[('Facebook','https://www.facebook.com/westsidemvpteam/about')]),
+ ('nedori','Nedori Photography','Photography',[('Portfolio','http://nedori.zenfolio.com')]),
+ ('diversityplus','Diversity Plus','Shop',[('Shop online','http://diversityplus.weebly.com/shop.html')]),
 ]
+
+STAFF=[
+ ('ST','Mrs. Sirena Thomas','Director of Mall Operations','(904) 394-0875','+19043940875','sthomas@tphcdec.org'),
+ ('BB','Mr. Brent Brown','Tenant Relations Manager','(904) 394-0875','+19043940875',None),
+ ('PW','Mrs. Pennie Williams','Business Center Manager','(904) 394-0875','+19043940875',None),
+ ('AM','Mr. Al Merrick','Director of Finance','(904) 695-0181','+19046950181',None),
+]
+DOORLOOP="https://app.doorloop.com/tenant-portal/rental-application/auth?companyId=66b6242d90e7caa440c6d1c5&propertyId=66be2c06aaa03ae0ac616d32&source=UnitLink&unitId=66be2c07aaa03ae0ac6170fd"
+FRONT_PDF="docs/front-display-application.pdf"
+VENUE_REQ="https://bit.ly/kpvenue"
+SHOPPER="Kingdom Plaza Mall is a special part of the West Side community of Jacksonville. They meet so many needs under one roof."
 
 REVIEWS_Q=[
  ('Gloriusq q','I absolutely love this place!! Very clean, calm and a great place for your family to come and just have fun!! Great food and an awesome staff!'),
